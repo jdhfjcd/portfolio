@@ -230,12 +230,27 @@ footer{border-top:1px solid var(--line)!important}
 #grid{user-select:text}#grid td.hit{box-shadow:inset 0 0 0 2px #1a73e8;background-image:linear-gradient(#1a73e833,#1a73e833)}
 .cutbox .rs thead,.cutbox .rs th,.win .rs thead,.win .rs th{display:none}
 .fig .sm{margin:12px 0 0;font-size:13px;color:var(--soft)}
+/* 使う人 */
+#who{background:var(--mist)}
+.personas{display:grid;gap:56px;margin-top:36px}
+.say{display:flex;align-items:center;gap:30px}
+.face{width:112px;height:112px;flex:none}
+.say p{position:relative;background:#fff;border:2px solid var(--ink);border-radius:24px;padding:18px 26px;font-size:clamp(19px,2.3vw,25px);font-weight:700;line-height:1.6;word-break:auto-phrase}
+.say p::before{content:"";position:absolute;left:-11px;top:50%;width:18px;height:18px;background:#fff;border:solid var(--ink);border-width:0 0 2px 2px;transform:translateY(-50%) rotate(45deg)}
+.persona h3{margin:26px 0 16px;font-size:clamp(20px,2.4vw,25px);line-height:1.5}
+.persona dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0}
+.persona dl div{background:#fff;border:1.5px solid var(--line);border-radius:18px;padding:18px 22px}
+.persona dt{font-weight:700;font-size:15px;color:var(--soft)}
+.persona dd{margin:4px 0 0;line-height:1.7;word-break:auto-phrase;text-wrap:balance}
+.persona .so{background:#1c1c1c;border-color:#1c1c1c;color:#fff}.persona .so dt{color:#fff}.persona .so dd{font-weight:700}
+@media(max-width:820px){.persona dl{grid-template-columns:minmax(0,1fr);gap:12px}.say{gap:20px}.face{width:76px;height:76px}.say p{padding:14px 18px;border-radius:18px}}
+header{background:#fff!important}.hero .fake{background:var(--mist)}
 </style>
 </head>
 <body>
 
 <div class="top"><div class="in">
- <div class="bar"><a class="home-link" href="../index.html#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>戻る</a><div class="nm">商談管理シート</div><nav aria-label="ページ内の移動"><a href="#why">課題</a><a href="#try">実際のシート</a><a href="#ui">工夫</a><a href="#result">効果</a></nav></div>
+ <div class="bar"><a class="home-link" href="../index.html#products"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>戻る</a><div class="nm">商談管理シート</div><nav aria-label="ページ内の移動"><a href="#who">使う人</a><a href="#why">課題</a><a href="#try">実際のシート</a><a href="#ui">工夫</a><a href="#result">効果</a></nav></div>
 </div></div>
 
 <header><div class="in">
@@ -248,6 +263,23 @@ footer{border-top:1px solid var(--line)!important}
   <div class="win" data-cut="goal 1-24" role="img" aria-label="整理後のシート。目標、実績、達成率が月ごとに並んでいる"></div>
  </div>
 </div></header>
+
+<section id="who"><div class="in">
+ <p class="label">使う人</p>
+ <h2>数字をまとめる人と、<br>引き継ぐ人</h2>
+ <ul class="personas">
+  <li class="persona">
+   <div class="say"><svg class="face" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#e6e6e2"/><path d="M14 92c2-20 16-26 34-26s32 6 34 26z" fill="#4a4a4a"/><circle cx="48" cy="46" r="23" fill="#ffd9b8"/><path d="M25 44c0-16 9-25 23-25 15 0 24 9 23 25-6-3-12-8-15-15-6 8-18 14-31 15z" fill="#2b2b2b"/><circle cx="40" cy="48" r="2.8" fill="#2b2b2b"/><circle cx="56" cy="48" r="2.8" fill="#2b2b2b"/><path d="M41 60c4-4 10-4 14 0" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-linecap="round"/><path d="M75 30c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#6bb7ef"/></svg><p>「会議がもう始まる！で、どの数字が正しいの？」</p></div>
+   <h3>会議の前に、数字をそろえたい営業リーダー</h3>
+   <dl><div><dt>場面</dt><dd>会議の直前。3つのファイルを見比べている</dd></div><div><dt>困りごと</dt><dd>どれが正しい数字か、作った人にしかわからない</dd></div><div class=so><dt>だから</dt><dd>シートを開けば、数字がそろっている形に</dd></div></dl>
+  </li>
+  <li class="persona">
+   <div class="say"><svg class="face" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#e6e6e2"/><path d="M14 92c2-20 16-26 34-26s32 6 34 26z" fill="#8a8a86"/><circle cx="48" cy="46" r="23" fill="#ffe0c4"/><path d="M23 60c-6-26 5-42 25-42s31 16 25 42l-6 1c2-12 0-20-5-26-10 5-22 5-29 1-5 6-6 13-4 25z" fill="#6b4a35"/><circle cx="40" cy="48" r="2.8" fill="#2b2b2b"/><circle cx="56" cy="48" r="2.8" fill="#2b2b2b"/><path d="M42 60c3 2 9 2 12 0" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-linecap="round"/></svg><p>「引き継いだけど、GASなんてわからない。壊したらどうしよう」</p></div>
+   <h3>年度が変わって、はじめてシートを触る人</h3>
+   <dl><div><dt>場面</dt><dd>新しい年の数値管理シートに切り替える</dd></div><div><dt>困りごと</dt><dd>GASがわからず、壊すのが怖い</dd></div><div class=so><dt>だから</dt><dd>触るのは赤枠だけ。URLを入れれば使える形に</dd></div></dl>
+  </li>
+ </ul>
+</div></section>
 
 <section id="why"><div class="in">
  <p class="label">課題</p>
