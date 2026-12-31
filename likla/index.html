@@ -72,6 +72,8 @@ h1{font-size:clamp(33px,5.2vw,62px);font-weight:900;line-height:1.25}
 .big small{font-size:.45em}
 .split{display:flex;height:46px;border-radius:8px;overflow:hidden;margin-top:14px;font-size:15px;font-weight:700}
 .split span{display:flex;align-items:center;padding-left:12px;white-space:nowrap}
+.two.poll{align-items:start}
+@media(min-width:901px){.two.poll{grid-template-rows:auto auto auto;row-gap:0}.two.poll>div{display:grid;grid-row:span 3;grid-template-rows:subgrid}.two.poll h3{align-self:end}}
 .voices{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
 .voices li{background:var(--pale);border-radius:12px;padding:14px 22px;font-weight:700}
 
@@ -244,10 +246,10 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
  <p class="label">課題</p>
  <h2>約8割が「混みすぎて使えない」を経験</h2>
  <p class="lead">短い昼休みなのに、学食の混み具合は着くまでわからない。企画の最初に、大学生へアンケートをとりました。</p>
- <div class="two" style="margin-top:44px">
+ <div class="two poll" style="margin-top:44px">
   <div><h3>混みすぎて学食を利用できないことがあった</h3><div class="big">78<small>%</small></div>
    <div class="split"><span style="width:36.4%;background:var(--deep);color:#fff">頻繁に 32人</span><span style="width:42%;background:#ffb5b4">たまに 37人</span><span style="width:21.6%;background:var(--line);font-weight:500">ない 19人</span></div></div>
-  <div><h3>混み具合を事前に知れたら、と思ったことがある</h3><div class="big">89<small>%</small></div>
+  <div><h3>混み具合を事前に知りたいと思う</h3><div class="big">89<small>%</small></div>
    <div class="split"><span style="width:45.5%;background:var(--deep);color:#fff">よく思う 40人</span><span style="width:43.2%;background:#ffb5b4">たまに思う 38人</span><span style="width:11.3%;background:var(--line);font-weight:500;padding-left:4px">10人</span></div></div>
  </div>
  <ul class="voices"><li>「学食に並びたくない！！」</li><li>「混雑状況が分かるものがあったら嬉しいです！」</li></ul>
