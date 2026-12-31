@@ -92,11 +92,11 @@ figcaption{font-size:14px;font-weight:700;margin-top:8px;line-height:1.6}
 .story li:not(:last-child)::after{content:"";position:absolute;left:164px;top:36px;bottom:0;width:4px;border-radius:9px;background:#FFD5D0}
 .story li{display:grid;grid-template-columns:130px 1fr;gap:74px;padding-bottom:34px;position:relative}
 .story li::before{content:"";position:absolute;left:155px;top:7px;width:22px;height:22px;border-radius:50%;background:var(--red);border:5px solid #fff;box-sizing:border-box;box-shadow:0 0 0 3px var(--red)}
-.story .when{text-align:right;color:var(--deep);font-size:16px;line-height:1.5;padding-top:6px;white-space:nowrap}
+.story .when{text-align:right;color:var(--deep);font-size:18px;line-height:36px;white-space:nowrap}
 .story h3{word-break:auto-phrase;margin:0;font-size:22px;font-weight:900;line-height:36px;text-align:left}
 .story p{word-break:auto-phrase;margin:4px 0 0;color:var(--soft)}
 .about>.in>.tags{justify-content:center;max-width:900px;margin:14px auto 0;padding:0}
-@media(max-width:860px){.story{margin-top:40px}.story li:not(:last-child)::after{left:9px;top:33px}.story li{grid-template-columns:1fr;gap:0;padding:0 0 30px 42px}.story li::before{left:0;top:4px}.story .when{text-align:left;padding-top:2px}.story .when br{display:none}.story h3{font-size:20px;line-height:1.5}}
+@media(max-width:860px){.story{margin-top:40px}.story li:not(:last-child)::after{left:9px;top:33px}.story li{grid-template-columns:1fr;gap:0;padding:0 0 30px 42px}.story li::before{left:0;top:4px}.story .when{text-align:left;line-height:28px;font-size:16px}.story h3{font-size:20px;line-height:1.5}}
 
 /* Links：1つだけなので細い帯に */
 .links{padding-top:34px;padding-bottom:34px}
