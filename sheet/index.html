@@ -245,6 +245,9 @@ footer{border-top:1px solid var(--line)!important}
 .persona .so{background:#1c1c1c;border-color:#1c1c1c;color:#fff}.persona .so dt{color:#fff}.persona .so dd{font-weight:700}
 @media(max-width:820px){.persona dl{grid-template-columns:minmax(0,1fr);gap:12px}.say{gap:20px}.face{width:76px;height:76px}.say p{padding:14px 18px;border-radius:18px}}
 header{background:#fff!important}.hero .fake{background:var(--mist)}
+.both{margin-top:36px}.pair{display:flex;flex:none}.nb{display:inline-block}.pair .face+.face{margin-left:-6px}.pair .face{border-radius:50%;box-shadow:0 0 0 4px var(--mist);background:var(--mist)}
+#who .personas{gap:40px;margin-top:32px}#who .persona h3{margin-top:0}
+@media(max-width:820px){.pair{flex-direction:column}.pair .face+.face{margin:-14px 0 0}}
 </style>
 </head>
 <body>
@@ -267,16 +270,15 @@ header{background:#fff!important}.hero .fake{background:var(--mist)}
 <section id="who"><div class="in">
  <p class="label">使う人</p>
  <h2>数字をまとめる人と、<br>引き継ぐ人</h2>
+ <div class="say both"><div class="pair"><svg class="face" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#e6e6e2"/><path d="M14 92c2-20 16-26 34-26s32 6 34 26z" fill="#4a4a4a"/><circle cx="48" cy="46" r="23" fill="#ffd9b8"/><path d="M25 44c0-16 9-25 23-25 15 0 24 9 23 25-6-3-12-8-15-15-6 8-18 14-31 15z" fill="#2b2b2b"/><circle cx="40" cy="48" r="2.8" fill="#2b2b2b"/><circle cx="56" cy="48" r="2.8" fill="#2b2b2b"/><path d="M41 60c4-4 10-4 14 0" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-linecap="round"/><path d="M75 30c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#6bb7ef"/></svg><svg class="face" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#e6e6e2"/><path d="M14 92c2-20 16-26 34-26s32 6 34 26z" fill="#8a8a86"/><circle cx="48" cy="46" r="23" fill="#ffe0c4"/><path d="M23 60c-6-26 5-42 25-42s31 16 25 42l-6 1c2-12 0-20-5-26-10 5-22 5-29 1-5 6-6 13-4 25z" fill="#6b4a35"/><circle cx="40" cy="48" r="2.8" fill="#2b2b2b"/><circle cx="56" cy="48" r="2.8" fill="#2b2b2b"/><path d="M41 60c4-4 10-4 14 0" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-linecap="round"/><path d="M75 30c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#6bb7ef"/></svg></div><p>「GASもシートも触るの初めて！<span class="nb">触っていいところとダメなところ</span>わかんない！」</p></div>
  <ul class="personas">
   <li class="persona">
-   <div class="say"><svg class="face" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#e6e6e2"/><path d="M14 92c2-20 16-26 34-26s32 6 34 26z" fill="#4a4a4a"/><circle cx="48" cy="46" r="23" fill="#ffd9b8"/><path d="M25 44c0-16 9-25 23-25 15 0 24 9 23 25-6-3-12-8-15-15-6 8-18 14-31 15z" fill="#2b2b2b"/><circle cx="40" cy="48" r="2.8" fill="#2b2b2b"/><circle cx="56" cy="48" r="2.8" fill="#2b2b2b"/><path d="M41 60c4-4 10-4 14 0" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-linecap="round"/><path d="M75 30c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#6bb7ef"/></svg><p>「会議がもう始まる！で、どの数字が正しいの？」</p></div>
    <h3>会議の前に、数字をそろえたい営業リーダー</h3>
    <dl><div><dt>場面</dt><dd>会議の直前。3つのファイルを見比べている</dd></div><div><dt>困りごと</dt><dd>どれが正しい数字か、作った人にしかわからない</dd></div><div class=so><dt>だから</dt><dd>シートを開けば、数字がそろっている形に</dd></div></dl>
   </li>
   <li class="persona">
-   <div class="say"><svg class="face" viewBox="0 0 96 96" aria-hidden="true"><circle cx="48" cy="48" r="46" fill="#e6e6e2"/><path d="M14 92c2-20 16-26 34-26s32 6 34 26z" fill="#8a8a86"/><circle cx="48" cy="46" r="23" fill="#ffe0c4"/><path d="M23 60c-6-26 5-42 25-42s31 16 25 42l-6 1c2-12 0-20-5-26-10 5-22 5-29 1-5 6-6 13-4 25z" fill="#6b4a35"/><circle cx="40" cy="48" r="2.8" fill="#2b2b2b"/><circle cx="56" cy="48" r="2.8" fill="#2b2b2b"/><path d="M42 60c3 2 9 2 12 0" fill="none" stroke="#2b2b2b" stroke-width="2.6" stroke-linecap="round"/></svg><p>「引き継いだけど、GASなんてわからない。壊したらどうしよう」</p></div>
-   <h3>年度が変わって、はじめてシートを触る人</h3>
-   <dl><div><dt>場面</dt><dd>新しい年の数値管理シートに切り替える</dd></div><div><dt>困りごと</dt><dd>GASがわからず、壊すのが怖い</dd></div><div class=so><dt>だから</dt><dd>触るのは赤枠だけ。URLを入れれば使える形に</dd></div></dl>
+   <h3>去年のシートを引き継いだ人</h3>
+   <dl><div><dt>場面</dt><dd>年度が変わって、初めて触る</dd></div><div><dt>困りごと</dt><dd>GASがわからず、壊すのが怖い</dd></div><div class=so><dt>だから</dt><dd>触るのは赤枠だけ。URLを入れれば使える</dd></div></dl>
   </li>
  </ul>
 </div></section>
