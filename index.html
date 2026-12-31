@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>jdhfjcd - Portfolio</title>
+<meta name="description" content="jdhfjcdのポートフォリオ。学食の混み具合がわかるアプリ「Likla」と、GASによる業務改善を紹介しています。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="jdhfjcd - Portfolio">
+<meta property="og:description" content="「迷う」と「めんどう」を、ちょっと減らすものを作っています。">
+<meta property="og:url" content="https://jdhfjcd.github.io/portfolio/">
+<meta property="og:image" content="https://jdhfjcd.github.io/portfolio/image/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="image/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- キャラクター（ごはんのお茶わん、スプレッドシート） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+ <symbol id="bowl" viewBox="0 0 160 160">
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"><path d="M60 34c-7-8 7-14 0-23"/><path d="M82 30c-7-8 7-14 0-23"/><path d="M104 34c-7-8 7-14 0-23"/></g>
+  <path d="M32 82c-5-20 12-28 22-24 5-15 27-18 36-5 14-8 32 2 29 15 10 2 12 10 9 16z" fill="#fff"/>
+  <path d="M18 78h124c4 0 6 3 6 7-2 33-22 58-50 62H62C34 143 14 118 12 85c0-4 2-7 6-7z" fill="#FFD166"/>
+  <path d="M12 85c0-4 2-7 6-7h124c4 0 6 3 6 7l-1 9H13z" fill="#F7B733"/>
+  <circle cx="60" cy="108" r="5.5" fill="#3A2A2A"/><circle cx="100" cy="108" r="5.5" fill="#3A2A2A"/>
+  <path d="M72 113q8 9 16 0" fill="none" stroke="#3A2A2A" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="47" cy="118" rx="7" ry="4.5" fill="#FF8E8E"/><ellipse cx="113" cy="118" rx="7" ry="4.5" fill="#FF8E8E"/>
+ </symbol>
+ <symbol id="sheet" viewBox="0 0 120 130">
+  <path d="M28 6h50l28 28v78a12 12 0 0 1-12 12H28a12 12 0 0 1-12-12V18A12 12 0 0 1 28 6z" fill="#fff"/>
+  <path d="M78 6l28 28H88a10 10 0 0 1-10-10z" fill="#BDE8D5"/>
+  <path d="M28 46h64M28 62h64" stroke="#D6EFE5" stroke-width="9" stroke-linecap="round"/><path d="M28 46h22M28 62h38" stroke="#5CC49B" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="46" cy="90" r="5" fill="#3A2A2A"/><circle cx="76" cy="90" r="5" fill="#3A2A2A"/>
+  <path d="M54 95q7 8 14 0" fill="none" stroke="#3A2A2A" stroke-width="3.6" stroke-linecap="round"/>
+  <ellipse cx="36" cy="99" rx="6" ry="4" fill="#FFB3B0"/><ellipse cx="86" cy="99" rx="6" ry="4" fill="#FFB3B0"/>
+ </symbol>
+</defs></svg>
+
+<nav class="nav" id="nav">
+ <a href="#top" class="nav-name">jdhfjcd</a>
+ <div><a href="#about">About</a><a href="#products">Products</a><a href="https://github.com/jdhfjcd" target="_blank" rel="noopener">GitHub</a></div>
+</nav>
+
+<header class="hero" id="top">
+ <svg class="chara bowl" aria-hidden="true"><use href="#bowl"/></svg>
+ <svg class="chara sheet" aria-hidden="true"><use href="#sheet"/></svg>
+ <h1>jdhfjcd</h1>
+ <p>アプリと、しごとが楽になる仕組みをつくる人</p>
+ <a class="down" href="#about" aria-label="下へ進む"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 2v25M3 18l9 9 9-9" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+</header>
+
+<main>
+<section class="about" id="about"><div class="in">
+ <h2>About</h2>
+ <div class="me">
+  <div class="face"><svg aria-hidden="true"><use href="#bowl"/></svg></div>
+  <div><p class="catch">説明書がいらない設計に、<br>とことんこだわる。</p>
+   <p>開いた瞬間に、次に何をすればいいかわかる。そんなUI/UXをめざして、使う人の「迷う」と「めんどう」をなくすアプリと仕組みをつくっています。</p></div>
+ </div>
+ <ol class="story">
+  <li><b class="when">はじまり</b><div><h3>未経験から、ものづくりの世界へ</h3><p>大学生のとき、プログラミングスクールに入る。</p></div></li>
+  <li><b class="when">2023年</b><div><h3>「学食、混みすぎ」から、<span class="nb">Liklaが生まれる</span></h3><p>学生88人の声を集め、混み具合がわかるWebサービス「Likla」をRuby on Railsで公開。</p></div></li>
+  <li><b class="when">営業の現場で</b><div><h3>チームの「めんどう」を、ボタン1つに</h3><p>営業チームのリーダーをしながら、GASで仕組みづくり。会議前の数値整理を3分の1以下に。</p></div></li>
+  <li><b class="when">2026年</b><div><h3>Liklaを、<span class="nb">Webサイトからアプリへ</span></h3><p>もっと使いやすくするために刷新。生成AIと一緒に、最初の版を1週間で開発。画面のひとつひとつを、今も磨いています。</p></div></li>
+  <li class="now"><b class="when">現在</b><div><h3>小さな悩みを、<span class="nb">ひとつずつプロダクトに</span></h3><p>身のまわりの「ちょっと困った」を解決するものを、たくさんつくっています。</p></div></li>
+ </ol>
+ <ul class="tags"><li>UI/UX設計</li><li>Flutter</li><li>Firebase</li><li>GAS</li><li>スプレッドシート</li><li>Ruby on Rails</li><li>Claude Code</li></ul>
+</div></section>
+
+<section class="products" id="products"><div class="in">
+ <h2>Products</h2>
+ <div class="cards">
+  <article class="card">
+   <img class="icon" src="image/likla-icon.png" width="112" height="112" alt="">
+   <h3>Likla</h3>
+   <p class="badges"><span class="b dev">開発中</span><span class="b kind">スマホアプリ</span></p>
+   <p class="desc">学食の混み具合が、<br>教室を出た瞬間にわかるアプリ</p>
+   <div class="go"><a class="pill main" href="likla/index.html#try">触ってみる</a><a class="pill" href="likla/index.html">くわしく見る</a><a class="pill" href="https://github.com/jdhfjcd/Likla-app" target="_blank" rel="noopener">GitHub</a></div>
+  </article>
+  <article class="card">
+   <div class="icon i2"><svg aria-hidden="true"><use href="#sheet"/></svg></div>
+   <h3>商談管理シート</h3>
+   <p class="badges"><span class="b used">業務改善</span><span class="b kind">GAS</span></p>
+   <p class="desc">3つのファイルを1つに。会議前の<br>数値整理が3分の1以下に</p>
+   <p class="demo">作り直したデモ版です。<br>シートの中の氏名、大学、数値は架空です。</p>
+   <div class="go"><a class="pill main" href="sheet/index.html#try">シートを見る</a><a class="pill" href="sheet/index.html">くわしく見る</a></div>
+  </article>
+ </div>
+</div></section>
+
+<section class="links" id="links"><div class="in">
+ <h2 class="sr">Links</h2>
+ <div class="icons">
+  <a href="https://github.com/jdhfjcd" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 13L6 24l11 11M31 13l11 11-11 11M27 8l-6 32" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>GitHubで見る</a>
+ </div>
+</div></section>
+</main>
+<footer>© 2026 jdhfjcd</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
