@@ -169,7 +169,8 @@ h1{font-size:clamp(33px,5.2vw,62px);font-weight:900;line-height:1.25}
 
 .sw{display:grid;grid-template-columns:1.2fr repeat(3,1fr);border:1.5px solid var(--line);border-radius:16px;overflow:hidden;margin-top:36px}
 .sw div{padding:24px;min-height:150px;line-height:1.6}
-.sw b{display:block;font-size:20px}
+.sw b{display:block;font-size:20px;margin-bottom:4px}
+.sub{margin-top:88px;padding-top:80px;border-top:1.5px solid var(--line)}
 .sw .logo{font-size:56px;line-height:1.3;display:grid;align-content:center}
 .sw .logo b{display:inline;font-size:inherit}
 .scale{display:grid;grid-template-columns:repeat(5,1fr);text-align:center;margin-top:32px;line-height:1.5;font-size:15px}
@@ -189,7 +190,7 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
  .hero,.two,.three{grid-template-columns:minmax(0,1fr)}
  .hero>div:first-child{padding-bottom:8px}
  .line{grid-template-columns:1fr}.line li{display:flex;gap:16px;align-items:center;text-align:left;padding:14px 18px}.line b{width:3em;flex-shrink:0}.line br{display:none}
- .sw{grid-template-columns:repeat(3,1fr)}.sw .logo{grid-column:1/-1;min-height:0;border-bottom:1.5px solid var(--line)}.sw div{padding:16px;font-size:14px;min-height:120px}
+ .sw{grid-template-columns:minmax(0,1fr)}.sw .logo{border-bottom:1.5px solid var(--line)}.sw div{padding:18px 20px;font-size:15px;min-height:0}.sub{margin-top:56px;padding-top:48px}
  .time li{grid-template-columns:minmax(0,1fr)}
  .vs svg{transform:rotate(90deg);width:40px}.vs{flex-direction:column;align-items:flex-start}
  }
@@ -252,7 +253,7 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
    <div class="split"><span style="width:45.5%;background:var(--deep);color:#fff">よく思う 40人</span><span style="width:43.2%;background:#ffb5b4">たまに思う 38人</span><span style="width:11.3%;background:var(--line);font-weight:500;padding-left:4px">10人</span></div></div>
  </div>
  <ul class="voices"><li>「学食に並びたくない！！」</li><li>「混雑状況が分かるものがあったら嬉しいです！」</li></ul>
- <p class="note" style="margin-top:24px;max-width:60em">2023年5〜7月に実施（回答88人）。右側の「10人」は「思わない」。制作者本人と所属コミュニティのメンバー計5人を除いても、順に77%、88%。</p>
+ <p class="note" style="margin-top:24px;max-width:60em">2023年5〜7月、大学生88人に聞きました。</p>
 </div></section>
 
 <section id="plan"><div class="in"><p class="label">方針</p><h2>だから、店探しより「今、空いている学食」</h2><div class="two gap">
@@ -280,7 +281,7 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
 
 <section id="ui"><div class="in">
  <h2>画面の工夫は、6つ</h2>
- <ol class="idx"><li><a href="#ui1"><span class="dot">1</span>ホーム画面</a></li><li><a href="#ui2"><span class="dot">2</span>情報がないとき</a></li><li><a href="#ui3"><span class="dot">3</span>混み具合の報告</a></li><li><a href="#ui4"><span class="dot">4</span>誤入力の防止</a></li><li><a href="#ui5"><span class="dot">5</span>マップと店舗</a></li><li><a href="#ui6"><span class="dot">6</span>色と見た目</a></li></ol>
+ <ol class="idx"><li><a href="#ui1"><span class="dot">1</span>ホーム画面</a></li><li><a href="#ui2"><span class="dot">2</span>情報がないとき</a></li><li><a href="#ui3"><span class="dot">3</span>混み具合の報告</a></li><li><a href="#ui4"><span class="dot">4</span>誤入力の防止</a></li><li><a href="#ui5"><span class="dot">5</span>マップと店舗</a></li><li><a href="#ui6"><span class="dot">6</span>色と絵文字</a></li></ol>
 </div></section>
 
 <section id="ui1" class="feat mist"><div class="in">
@@ -297,11 +298,12 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
 <section id="ui2" class="feat"><div class="in">
  <p class="label"><b>2</b>情報がないとき</p>
  <div><h2>データがなくても、推測で埋めない</h2>
+  <p class="lead">「空いてるはず」と思って行ったら、混んでいた。そんながっかりを防ぐため、情報の確かさで見せ方を変えています。</p>
   <ol class="same gap">
    <li><h3><span class="dot">A</span>直近20分に報告がある</h3><p>今の混み具合を、黒ではっきり見せる。</p><div class="scr"><b>😐 ちょい混み</b><strong>約10分</strong><span>たった今・1人が報告</span></div></li>
    <li><h3><span class="dot">B</span>過去の記録だけがある</h3><p>いつもの傾向を、グレーで控えめに見せる。</p><div class="scr gray"><b>いつもこの時間は 🙂 空いてる</b><strong>約5分</strong><span>今の報告なし・過去8件の報告から</span></div></li>
    <li><h3><span class="dot">C</span>どちらもない</h3><p>推測せず、「--」と正直に伝える。</p><div class="scr"><b>混み具合</b><strong>--</strong><span>最近の報告なし</span></div></li>
-  </ol><p class="note" style="margin-top:20px">アプリの表示を、比べやすいように同じ大きさで並べたもの。数値は例です。</p></div>
+  </ol></div>
 </div></section>
 
 <section id="ui3" class="feat mist"><div class="in">
@@ -332,10 +334,13 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
 </div></section>
 
 <section id="ui6" class="feat"><div class="in">
- <p class="label"><b>6</b>色と見た目</p>
- <div><h2>色は3つだけ。混み具合に目が向く</h2>
-  <div class="sw"><div class="logo"><span><b>L</b>ikla</span></div><div style="background:#000;color:#fff"><b>黒</b>文字、主要なボタン</div><div style="background:var(--red)"><b>赤</b>リンク、選択中のタブ</div><div><b>白</b>背景</div></div>
-  <p class="lead">混み具合は色だけに頼らず、絵文字、言葉、分数の3つで伝えます。</p>
+ <p class="label"><b>6</b>色と絵文字</p>
+ <div><h2>色は、赤・黒・白の3つだけ</h2>
+  <p class="lead">急いでいる昼休みに、見る場所で迷わせないため。色を減らして、それぞれに役割を持たせました。</p>
+  <div class="sw"><div class="logo"><span><b>L</b>ikla</span></div><div style="background:#000;color:#fff"><b>黒＝読むところ</b>待ち時間や店の名前を、くっきり見せる</div><div style="background:var(--red)"><b>赤＝目を引くところ</b>オススメや、選択中のタブの目印に</div><div><b>白＝背景</b>何も足さず、文字と絵文字を目立たせる</div></div>
+  </div>
+ <div class="sub"><h2>混み具合は、絵文字でわかる</h2>
+  <p class="lead">言葉と待ち時間もセットで表示。急いでいても、ぱっと見で伝わります。</p>
   <div class="scale"><div><i>😆</i><b>ガラガラ</b><span>待ちなし</span></div><div><i>🙂</i><b>空いてる</b><span>約5分</span></div><div><i>😐</i><b>ちょい混み</b><span>約10分</span></div><div><i>😣</i><b>混んでる</b><span>約15分</span></div><div><i>🔥</i><b>激混み</b><span>20分以上</span></div></div></div>
 </div></section>
 
@@ -344,9 +349,9 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
  <h2>生成AIで、アプリ開発を1週間に短縮</h2>
  <div class="vs"><div class="old"><span class="soft">初代 Webサイト（2023年）</span><strong>約3か月</strong><span class="note">自力で開発。企画と調査の期間も含む</span></div>
   <svg viewBox="0 0 56 40" aria-hidden="true"><path d="M2 20h48M34 5l16 15-16 15" fill="none" stroke="#ff4d4f" stroke-width="6"/></svg>
-  <div class="new"><span>アプリ版（2026年）</span><strong>1週間</strong><span class="note">最初の版ができるまで。その後も改善中</span></div></div>
+  <div class="new"><span>アプリ版（2026年）</span><strong>1週間</strong><span class="note">ver.0.0ができるまで。その後も改善中</span></div></div>
  <ol class="line"><li><b>調査</b><span>学生88人の<br>声を集める</span></li><li><b>設計</b><span>画面と体験を<br>考える</span></li><li><b>仕様</b><span>動きとルールを<br>決める</span></li><li class="on"><b>実装</b><span>Claude Codeで<br>短縮</span></li><li><b>確認</b><span>実機で触って<br>直す</span></li></ol>
- <div class="two"><div><h3>自分が決めること</h3><p class="soft">誰の、どんな困りごとを、どう解くか。2023年に自力で開発した経験が、AIへの指示と仕上がりの判断を支えています。</p></div><div><h3>Claude Codeに任せること</h3><p class="soft">決めた仕様を、動く画面にすること。Flutter、Firebase、Google Maps、Places APIで実装しています。</p></div></div>
+ <div class="two"><div><h3>自分が決めること</h3><p class="soft">誰の、どんな困りごとを、どう解くか。ユーザーの声を企画へ反映することに注力しました。</p></div><div><h3>Claude Codeに任せること</h3><p class="soft">決めた仕様を、動く画面にすること。Flutter、Firebase、Google Maps、Places APIで実装しています。</p></div></div>
  <p style="margin-top:36px"><a class="git" href="https://github.com/jdhfjcd/Likla-app" target="_blank" rel="noopener">コードをGitHubで見る</a></p>
 </div></section>
 
@@ -358,7 +363,7 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
   <li><span>2023年8月〜2024年12月</span><p>プログラミングスクールで長期インターン。営業と顧客対応、GASでの業務改善</p></li>
   <li><span>2024年8月</span><p>Benesse Flutterハッカソンで、TAとして技術サポート</p></li>
   <li><span>2025年1月〜2026年12月</span><p>同スクールのCRM改修を業務委託で担当。開発から運用サポートまで</p></li>
-  <li><span class="key">2026年5月〜</span><div><h3>Flutterでアプリに刷新</h3><p class="soft">生成AI（Claude Code）で、最初の版を1週間で開発。</p></div></li>
+  <li><span class="key">2026年5月〜</span><div><h3>Flutterでアプリに刷新</h3><p class="soft">生成AI（Claude Code）で、ver.0.0を1週間で開発。</p></div></li>
  </ol>
 </div></section>
 
