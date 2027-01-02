@@ -1,14 +1,15 @@
-document.documentElement.classList.add('js');
+// 最初の画面：キャラクターの「困りごと」が、順番に「答え」へ変わる
+const tiles = [...document.querySelectorAll('.tile')];
+const calm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+const answer = i => tiles.forEach((t, k) => t.classList.toggle('ok', k === i));
+let turn = -1, held = false;
 
-// 下にスクロールすると、メニューに白い背景をつける
-const nav = document.getElementById('nav');
-const onScroll = () => nav.classList.toggle('on', scrollY > 60);
-addEventListener('scroll', onScroll, { passive: true });
-onScroll();
-
-// 見えたところから、ふわっと表示する
-const targets = document.querySelectorAll('h2, .me, .card, .icons');
-const seen = new IntersectionObserver(list => list.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add('in-view'); seen.unobserve(e.target); }
-}), { threshold: 0.12 });
-targets.forEach(el => { el.classList.add('fade'); seen.observe(el); });
+if (calm) {
+  tiles.forEach(t => t.classList.add('ok'));
+} else {
+  setInterval(() => { if (!held && !document.hidden) { turn = (turn + 1) % tiles.length; answer(turn); } }, 2400);
+  tiles.forEach((t, i) => {
+    for (const e of ['mouseenter', 'focus']) t.addEventListener(e, () => { held = true; turn = i; answer(i); });
+    for (const e of ['mouseleave', 'blur']) t.addEventListener(e, () => { held = false; });
+  });
+}

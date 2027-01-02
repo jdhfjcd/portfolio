@@ -14,7 +14,7 @@
 <link rel="icon" href="image/icon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Zen+Maru+Gothic:wght@500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -40,40 +40,24 @@
  </symbol>
 </defs></svg>
 
-<nav class="nav" id="nav">
- <a href="#top" class="nav-name">jdhfjcd</a>
- <div><a href="#about">About</a><a href="#products">Products</a><a href="https://github.com/jdhfjcd" target="_blank" rel="noopener">GitHub</a></div>
-</nav>
-
-<header class="hero" id="top">
- <svg class="chara bowl" aria-hidden="true"><use href="#bowl"/></svg>
- <svg class="chara sheet" aria-hidden="true"><use href="#sheet"/></svg>
- <h1>jdhfjcd</h1>
- <p>アプリと、しごとが楽になる仕組みをつくる人</p>
- <a class="down" href="#about" aria-label="下へ進む"><svg viewBox="0 0 24 30" aria-hidden="true"><path d="M12 2v25M3 18l9 9 9-9" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-</header>
+<header class="top" id="top"><div class="in">
+ <div class="bar"><a class="name" href="#top">jdhfjcd</a><nav aria-label="ページ内の移動"><a href="#products">作品</a><a href="#about">歩み</a><a href="https://github.com/jdhfjcd" target="_blank" rel="noopener">GitHub</a></nav></div>
+ <div class="hero">
+  <div class="intro">
+   <h1><span>「迷う」と</span><span>「めんどう」を、</span><span>なくす。</span></h1>
+   <p>開いた瞬間に、次に何をすればいいかわかる。説明書がいらない設計にこだわって、アプリと、しごとが楽になる仕組みをつくっています。</p>
+  </div>
+  <div class="tiles" id="tiles">
+   <a class="tile t1" href="likla/index.html"><span class="talk"><q>お昼、どこにする？</q><b>ここ、空いてるよ！</b></span><svg aria-hidden="true"><use href="#bowl"/></svg><small>Likla</small></a>
+   <a class="tile t2" href="sheet/index.html"><span class="talk"><q>会議の数字、どこ？</q><b>1つにまとめたよ</b></span><svg aria-hidden="true"><use href="#sheet"/></svg><small>商談管理シート</small></a>
+   <a class="tile t3" href="pentore/index.html"><span class="talk"><q>今日、何する？</q><b>胸トレ、20分！</b></span><img src="pentore/img/penta-encourage.webp" width="440" height="480" alt=""><small>ぺんトレ</small></a>
+  </div>
+ </div>
+</div></header>
 
 <main>
-<section class="about" id="about"><div class="in">
- <h2>About</h2>
- <div class="me">
-  <div class="face"><svg aria-hidden="true"><use href="#bowl"/></svg></div>
-  <div><p class="catch">説明書がいらない設計に、<br>とことんこだわる。</p>
-   <p>開いた瞬間に、次に何をすればいいかわかる。そんなUI/UXをめざして、使う人の「迷う」と「めんどう」をなくすアプリと仕組みをつくっています。</p></div>
- </div>
- <ol class="story">
-  <li><b class="when">はじまり</b><div><h3>未経験から、ものづくりの世界へ</h3><p>大学生のとき、プログラミングスクールに入る。</p></div></li>
-  <li><b class="when">2023年</b><div><h3>「学食、混みすぎ」から、<span class="nb">Liklaが生まれる</span></h3><p>学生88人の声を集め、混み具合がわかるWebサービス「Likla」をRuby on Railsで公開。</p></div></li>
-  <li><b class="when">2024年</b><div><h3>営業の実務で、<span class="nb">使われる仕組みをつくる</span></h3><p>プログラミングスクールで長期インターン。営業と顧客対応をしながら、現場で使う仕組みをGASで開発。</p></div></li>
-  <li><b class="when">2025年</b><div><h3>「めんどう」をなくすのが、<span class="nb">仕事になる</span></h3><p>大学卒業後、同じスクールの業務委託でCRM改修を担当。本業と並行しながら、開発から運用サポートまで。</p></div></li>
-  <li><b class="when">2026年</b><div><h3>Liklaを、<span class="nb">Webサイトからアプリへ</span></h3><p>もっと使いやすくするために刷新。生成AIと一緒に、ver.0.0を1週間で開発。画面のひとつひとつを、今も磨いています。</p></div></li>
-  <li class="now"><b class="when">現在</b><div><h3>小さな悩みを、<span class="nb">ひとつずつプロダクトに</span></h3><p>身のまわりの「ちょっと困った」を解決するものを、たくさんつくっています。</p></div></li>
- </ol>
- <ul class="tags"><li>UI/UX設計</li><li>Flutter</li><li>Firebase</li><li>GAS</li><li>スプレッドシート</li><li>Ruby on Rails</li><li>Claude Code</li></ul>
-</div></section>
-
 <section class="products" id="products"><div class="in">
- <h2>Products</h2>
+ <h2>作品</h2>
  <div class="cards">
   <article class="card">
    <img class="icon" src="image/likla-icon.png" width="112" height="112" alt="">
@@ -100,14 +84,21 @@
  </div>
 </div></section>
 
-<section class="links" id="links"><div class="in">
- <h2 class="sr">Links</h2>
- <div class="icons">
-  <a href="https://github.com/jdhfjcd" target="_blank" rel="noopener"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M17 13L6 24l11 11M31 13l11 11-11 11M27 8l-6 32" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>GitHubで見る</a>
- </div>
+<section class="about" id="about"><div class="in">
+ <div class="side"><h2>歩み</h2><p>身のまわりの「ちょっと困った」から、つくるものが決まってきました。</p>
+  <h3>使用技術</h3>
+  <dl><div><dt>デザイン</dt><dd>UI/UX設計<br>Figma</dd></div><div><dt>アプリ開発</dt><dd>Flutter（Dart）<br>Firebase</dd></div><div><dt>Web開発</dt><dd>Ruby on Rails</dd></div><div><dt>業務自動化</dt><dd>Google Apps Script<br>Google スプレッドシート</dd></div><div><dt>生成AI</dt><dd>Claude Code</dd></div></dl></div>
+ <ol class="story">
+  <li><b class="when">はじまり</b><div><h3>未経験から、ものづくりの世界へ</h3><p>大学生のとき、プログラミングスクールに入る。</p></div></li>
+  <li><b class="when">2023年</b><div><h3>「学食、混みすぎ」から、<span class="nb">Liklaが生まれる</span></h3><p>学生88人の声を集め、混み具合がわかるWebサービス「Likla」をRuby on Railsで公開。</p></div></li>
+  <li><b class="when">2024年</b><div><h3>営業の実務で、<span class="nb">使われる仕組みをつくる</span></h3><p>プログラミングスクールで長期インターン。営業と顧客対応をしながら、現場で使う仕組みをGASで開発。</p></div></li>
+  <li><b class="when">2025年</b><div><h3>「めんどう」をなくすのが、<span class="nb">仕事になる</span></h3><p>大学卒業後、同じスクールの業務委託でCRM改修を担当。本業と並行しながら、開発から運用サポートまで。</p></div></li>
+  <li><b class="when">2026年</b><div><h3>Liklaを、<span class="nb">Webサイトからアプリへ</span></h3><p>もっと使いやすくするために刷新。生成AIと一緒に、ver.0.0を1週間で開発。画面のひとつひとつを、今も磨いています。</p></div></li>
+  <li class="now"><b class="when">現在</b><div><h3>小さな悩みを、<span class="nb">ひとつずつプロダクトに</span></h3><p>身のまわりの「ちょっと困った」を解決するものを、たくさんつくっています。</p></div></li>
+ </ol>
 </div></section>
 </main>
-<footer>© 2026 jdhfjcd</footer>
+<footer><div class="in"><b>jdhfjcd</b><a href="https://github.com/jdhfjcd" target="_blank" rel="noopener">GitHubで見る</a><small>© 2026 jdhfjcd</small></div></footer>
 
 <script src="js/main.js"></script>
 </body>
