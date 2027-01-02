@@ -137,17 +137,18 @@ h1{font-size:clamp(32px,4.9vw,56px)}.hero p.lead{font-size:18px}
 <style>
 .idx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:28px}.idx a{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 16px;border:2px solid var(--line);border-radius:16px;background:#fff;text-decoration:none;font-weight:700;line-height:1.4}.idx a:hover{border-color:var(--orange);background:var(--tint)}
 .no{display:grid;place-items:center;flex:none;width:34px;height:34px;border-radius:50%;background:var(--dark);color:#fff;font-weight:900;font-size:17px;line-height:1}
-.feat .in{display:grid;grid-template-columns:1fr 1fr;gap:32px 72px;align-items:center}.feat .label{padding-left:5px}.feat .label .no{width:28px;height:28px;font-size:15px}.feat h2{font-size:clamp(25px,3.2vw,35px)}.feat .big{width:100%;font-weight:700}
+.feat .in{display:grid;grid-template-columns:1fr 1fr;gap:32px 72px;align-items:start}:is(#ui1,#ui2,#ui6,#ui7,#ui8) .big{align-self:center}.feat .label{padding-left:5px}.feat .label .no{width:28px;height:28px;font-size:15px}.feat h2{font-size:clamp(25px,3.2vw,35px)}.feat .big{width:100%;font-weight:700}
 .noti{display:flex;gap:14px;background:#fff;border:2px solid var(--line);border-radius:20px;padding:14px 16px;margin-top:12px;text-align:left}.noti img{width:46px;height:46px;border-radius:12px;flex:none}.noti small{color:var(--slate);font-size:13px}.noti p{font-weight:700;font-size:16px;line-height:1.6}
 .sel{display:flex;flex-wrap:wrap;gap:8px}.sel button{min-height:46px;padding:0 20px;border-radius:23px;border:2px solid var(--line);background:#fff;font-weight:700}.sel [aria-pressed=true]{border-color:var(--orange);background:var(--tint)}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}.shots div{border:6px solid #071A2E;border-radius:28px;overflow:hidden;background:#fff}.shots img{width:100%}@media(max-width:480px){.shots{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:76%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.shots div{scroll-snap-align:start}}
 .weeks{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;text-align:center}.weeks li{border:2px solid var(--line);border-radius:14px;padding:8px 0;font-size:26px;line-height:1.5;background:#fff}.weeks small{display:block;font-size:13px;color:var(--slate)}.weeks .ic{background:#E6F3FB;border-color:#A9CDE6}
 .cam{background:var(--navy);border-radius:24px;padding:18px 22px 20px;color:#fff}.cam svg{display:block;width:100%;height:220px}.cam .n{display:flex;justify-content:space-between;align-items:center;gap:12px}.cam .n b{font-size:46px;line-height:1.1;color:#FFB070}.cam input{width:100%;height:44px;accent-color:var(--orange)}
 .podium{display:grid;grid-template-columns:repeat(3,1fr);align-items:end;text-align:center;border:2px solid var(--orange);background:var(--tint);border-radius:20px;padding:20px 12px 18px}.podium i{font-style:normal;font-size:34px;display:block;line-height:1.3}.podium li:nth-child(2){padding-bottom:22px}.podium b{display:block}.podium span{color:var(--dark)}
 .eqs{display:grid;gap:10px;margin-top:16px}.eqs li{display:flex;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;border-top:2px solid var(--line);padding-top:10px}.eqs span{color:var(--dark)}.eqn{font-size:54px;line-height:1.2;color:var(--dark)}
 @media(max-width:820px){.idx{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.idx a{padding:8px 10px;font-size:15px;gap:9px}.feat .in{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="ui" style="padding-bottom:44px"><div class="in"><h2>画面と設計の工夫は、7つ</h2>
- <ol class="idx"><li><a href="#ui1"><span class="no">1</span>ホーム</a></li><li><a href="#ui2"><span class="no">2</span>メニュー</a></li><li><a href="#ui3"><span class="no">3</span>続け方</a></li><li><a href="#ui4"><span class="no">4</span>ぺん太の圧</a></li><li><a href="#ui5"><span class="no">5</span>カメラ</a></li><li><a href="#ui6"><span class="no">6</span>友達</a></li><li><a href="#ui7"><span class="no">7</span>器具</a></li></ol></div></section>
+<section id="ui" style="padding-bottom:44px"><div class="in"><h2>画面と設計の工夫は、8つ</h2>
+ <ol class="idx"><li><a href="#ui1"><span class="no">1</span>ホーム</a></li><li><a href="#ui2"><span class="no">2</span>メニュー</a></li><li><a href="#ui3"><span class="no">3</span>種目の見本</a></li><li><a href="#ui4"><span class="no">4</span>続け方</a></li><li><a href="#ui5"><span class="no">5</span>ぺん太の圧</a></li><li><a href="#ui6"><span class="no">6</span>カメラ</a></li><li><a href="#ui7"><span class="no">7</span>友達</a></li><li><a href="#ui8"><span class="no">8</span>器具</a></li></ol></div></section>
 
 <section id="ui1" class="feat cream"><div class="in">
  <div><p class="label"><span class="no">1</span>ホーム</p><h2>数字ではなく、<span class="nb">ぺん太が主役</span></h2><p class="lead">ホームの上に、連続記録やレベルは並べない。いちばん目立つのは、ぺん太と「あと何回で進化するか」です。</p><p class="lead">胸、肩、腹、脚。鍛えた部位のゲージが伸びるので、やった分がその日のうちに見えます。</p></div>
@@ -160,27 +161,32 @@ h1{font-size:clamp(32px,4.9vw,56px)}.hero p.lead{font-size:18px}
 </div></section>
 
 <section id="ui3" class="feat cream"><div class="in">
- <div><p class="label"><span class="no">3</span>続け方</p><h2>「毎日」ではなく、<span class="nb">「毎週」をほめる</span></h2><p class="lead">毎日の連続記録は、1日休むだけで途切れます。だから週に1回でもやれば、1週と数えることにしました。</p><p class="lead">まるまる1週休んでも、1週だけなら自動で守ります。それでも途切れたら、責めずに軽い「復帰クエスト」から。</p></div>
- <div class="big"><div class="card"><p class="h22 ctr" style="margin-bottom:14px">🔥 連続4週</p><ul class="weeks"><li>🔥<small>1週目</small></li><li>🔥<small>2週目</small></li><li class="ic">🧊<small>休み</small></li><li>🔥<small>3週目</small></li><li>🔥<small>4週目</small></li><li style="opacity:.5">…<small>来週</small></li></ul><p class="note" style="margin-top:12px">🧊 は自動で守られた週。週数は増えませんが、途切れもしません。</p></div></div>
+ <div><p class="label"><span class="no">3</span>種目の見本</p><h2>名前を知らない種目でも、<span class="nb">見ればできる</span></h2><p class="lead">「フラットダンベルフライ」と言われても、初心者にはわかりません。だから、ほとんどの種目に、動画かGIFの見本をつけました。</p><p class="lead">見本の下には、効く場所、やり方、1セットの流れ、注意点。調べに行かなくても、この画面だけで始められます。</p></div>
+ <div class="big"><div class="shots" tabindex="0" aria-label="実際の画面"><div><img src="img/exercise-list.webp" width="445" height="908" loading="lazy" alt="種目をえらぶ画面。種目ごとに、見本、難しさ、鍛える場所を塗った体の絵が並んでいる"></div><div><img src="img/exercise-detail.webp" width="445" height="888" loading="lazy" alt="フラットダンベルフライの説明画面。効く場所、やり方、1セットの流れ、注意点が並んでいる"></div></div><p class="note" style="margin-top:12px;font-weight:500">実際の画面です。アプリでは、再生ボタンを押すと見本の動画かGIFを確認できます。</p></div>
 </div></section>
 
 <section id="ui4" class="feat"><div class="in">
- <div><p class="label"><span class="no">4</span>ぺん太の圧</p><h2>責めない。<span class="nb">でも、しつこい</span></h2><p class="lead">通知は、ぺん太が「かまって」とせがむ文面にしました。やらなかったことを責めたり、人格を否定したりする言葉は使いません。</p><p class="lead">圧の強さは3段階。やる日の決まった時刻と、やらなかった次の日の朝に届きます。</p></div>
- <div class="big"><div style="display:flex;align-items:end;justify-content:space-between;gap:12px"><div class="sel" id="tone" role="group" aria-label="通知の圧"></div><img src="img/penta-encourage.webp" width="440" height="480" alt="" id="toneP" style="width:104px;height:112px;object-fit:contain"></div><div id="notes" aria-live="polite"></div></div>
+ <div><p class="label"><span class="no">4</span>続け方</p><h2>「毎日」ではなく、<span class="nb">「毎週」をほめる</span></h2><p class="lead">毎日の連続記録は、1日休むだけで途切れます。だから週に1回でもやれば、1週と数えることにしました。</p><p class="lead">まるまる1週休んでも、1週だけなら自動で守ります。それでも途切れたら、責めずに軽い「復帰クエスト」から。</p><p class="lead">目標は、週2回×10分から週4回×30分まで。曜日も自由に決められます。途中で下げても、ペナルティはありません。</p></div>
+ <div class="big"><div class="card"><p class="h22 ctr" style="margin-bottom:14px">🔥 連続4週</p><ul class="weeks"><li>🔥<small>1週目</small></li><li>🔥<small>2週目</small></li><li class="ic">🧊<small>休み</small></li><li>🔥<small>3週目</small></li><li>🔥<small>4週目</small></li><li style="opacity:.5">…<small>来週</small></li></ul><p class="note" style="margin-top:12px">🧊 は自動で守られた週。週数は増えませんが、途切れもしません。</p></div><div class="shots" tabindex="0" aria-label="実際の画面" style="margin-top:20px"><div><img src="img/plan.webp" width="445" height="886" loading="lazy" alt="習慣プランの画面。週2回×10分、週3回×20分、週4回×30分、カスタムから選び、曜日とリマインドの時刻を決める"></div><div><img src="img/settings.webp" width="445" height="886" loading="lazy" alt="設定の画面。習慣プラン、通知の時刻、次の日の朝の通知、通知の圧、カメラカウントなどを変えられる"></div></div><p class="note" style="margin-top:12px;font-weight:500">実際の画面です。目標も通知も、あとから変えられます。</p></div>
 </div></section>
 
 <section id="ui5" class="feat cream"><div class="in">
- <div><p class="label"><span class="no">5</span>カメラ</p><h2>スマホを置くだけで、<span class="nb">回数を数える</span></h2><p class="lead">ダンベルを持っていると、スマホは触れません。そこで、カメラで関節の角度を見て、曲げて伸ばしたら1回と数えます。</p><p class="lead">34種目のうち、32種目に対応。残りの2つは、回数ではなく秒数で測る種目です。左右交互の動きは、左右そろって1回と数えます。</p><p class="lead">映像は保存も送信もせず、端末の中だけで処理します。使わずに、手で記録することもできます。</p></div>
- <div class="big"><div class="cam"><div class="n"><span id="hint" role="status"></span><b><span id="cnt">0</span>回</b></div><svg viewBox="0 0 260 200" id="pose" aria-hidden="true"></svg><label for="knee" style="font-size:15px">ひざの角度を動かしてみる</label><input type="range" id="knee" min="70" max="175" value="172"></div><p class="note" style="margin-top:10px;font-weight:500">数え方のしくみを、簡単にした図です。</p></div>
+ <div><p class="label"><span class="no">5</span>ぺん太の圧</p><h2>責めない。<span class="nb">でも、しつこい</span></h2><p class="lead">通知は、ぺん太が「かまって」とせがむ文面にしました。やらなかったことを責めたり、人格を否定したりする言葉は使いません。</p><p class="lead">圧の強さは3段階。やる日の決まった時刻と、やらなかった次の日の朝に届きます。</p></div>
+ <div class="big"><div style="display:flex;align-items:end;justify-content:space-between;gap:12px"><div class="sel" id="tone" role="group" aria-label="通知の圧"></div><img src="img/penta-encourage.webp" width="440" height="480" alt="" id="toneP" style="width:104px;height:112px;object-fit:contain"></div><div id="notes" aria-live="polite"></div></div>
 </div></section>
 
 <section id="ui6" class="feat"><div class="in">
- <div><p class="label"><span class="no">6</span>友達</p><h2>くらべるのは、<span class="nb">「続いた週数」だけ</span></h2><p class="lead">友達に見えるのは、名前と連続週数だけ。体重も、回数も、持ち上げた重さも見えません。</p><p class="lead">強い人ではなく、続けた人が上に来ます。つながるのは招待コードを教え合った人だけで、自由に書けるチャットもありません。</p></div>
- <div class="big"><ol class="podium"><li><i>🥈</i><b>キミ</b><span>5週</span></li><li><i>🥇</i><b>そら</b><span>8週</span></li><li><i>🥉</i><b>はる</b><span>3週</span></li></ol><p class="note" style="margin-top:10px;font-weight:500">名前と週数は見本です。</p></div>
+ <div><p class="label"><span class="no">6</span>カメラ</p><h2>スマホを置くだけで、<span class="nb">回数を数える</span></h2><p class="lead">ダンベルを持っていると、スマホは触れません。そこで、カメラで関節の角度を見て、曲げて伸ばしたら1回と数えます。</p><p class="lead">34種目のうち、32種目に対応。残りの2つは、回数ではなく秒数で測る種目です。左右交互の動きは、左右そろって1回と数えます。</p><p class="lead">映像は保存も送信もせず、端末の中だけで処理します。使わずに、手で記録することもできます。</p></div>
+ <div class="big"><div class="cam"><div class="n"><span id="hint" role="status"></span><b><span id="cnt">0</span>回</b></div><svg viewBox="0 0 260 200" id="pose" aria-hidden="true"></svg><label for="knee" style="font-size:15px">ひざの角度を動かしてみる</label><input type="range" id="knee" min="70" max="175" value="172"></div><p class="note" style="margin-top:10px;font-weight:500">数え方のしくみを、簡単にした図です。</p></div>
 </div></section>
 
 <section id="ui7" class="feat cream"><div class="in">
- <div><p class="label"><span class="no">7</span>器具</p><h2>器具がなくても、<span class="nb">できる種目は隠さない</span></h2><p class="lead">種目ごとに、器具を「必須」と「あれば使う」に分けました。</p><p class="lead">たとえばショルダープレスは、ダンベルがあれば立ってでき、ベンチがあれば座ってもできます。「ベンチの種目」とひとまとめにしていたら、ベンチのない人から隠れてしまうところでした。</p></div>
+ <div><p class="label"><span class="no">7</span>友達</p><h2>くらべるのは、<span class="nb">「続いた週数」だけ</span></h2><p class="lead">友達に見えるのは、名前と連続週数だけ。体重も、回数も、持ち上げた重さも見えません。</p><p class="lead">強い人ではなく、続けた人が上に来ます。つながるのは招待コードを教え合った人だけで、自由に書けるチャットもありません。</p></div>
+ <div class="big"><ol class="podium"><li><i>🥈</i><b>キミ</b><span>5週</span></li><li><i>🥇</i><b>そら</b><span>8週</span></li><li><i>🥉</i><b>はる</b><span>3週</span></li></ol><p class="note" style="margin-top:10px;font-weight:500">名前と週数は見本です。</p></div>
+</div></section>
+
+<section id="ui8" class="feat"><div class="in">
+ <div><p class="label"><span class="no">8</span>器具</p><h2>器具がなくても、<span class="nb">できる種目は隠さない</span></h2><p class="lead">種目ごとに、器具を「必須」と「あれば使う」に分けました。</p><p class="lead">たとえばショルダープレスは、ダンベルがあれば立ってでき、ベンチがあれば座ってもできます。「ベンチの種目」とひとまとめにしていたら、ベンチのない人から隠れてしまうところでした。</p></div>
  <div class="big"><div class="card"><p>持っている器具</p><div class="sel" id="eq" role="group" aria-label="持っている器具" style="margin:8px 0 14px"><button type="button" data-e="d">ダンベル</button><button type="button" data-e="b">ベンチ</button></div><div role="status"><p>できる種目　<b class="eqn" id="eqn"></b> / 34種目</p><ul class="eqs"><li>ショルダープレス<span id="press"></span></li><li>ダンベルフライ<span id="fly"></span></li></ul></div></div></div>
 </div></section>
 
