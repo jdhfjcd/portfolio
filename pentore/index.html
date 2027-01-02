@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ぺんトレ｜開いた瞬間に、今日やることが決まっている筋トレアプリ</title>
+<title>ぺんトレ｜家トレ、サボりがちな人へ。</title>
 <meta name="description" content="器具は買ったのに、続かない。そんな人のための自宅筋トレアプリ「ぺんトレ」。画面を実際に触れる、jdhfjcdのポートフォリオ。">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ぺんトレ｜開いた瞬間に、今日やることが決まっている筋トレアプリ">
-<meta property="og:description" content="器具は買ったのに、続かない。そんな人のための自宅筋トレアプリ">
+<meta property="og:title" content="ぺんトレ｜家トレ、サボりがちな人へ。">
+<meta property="og:description" content="開いた瞬間に、今日やることが決まっている筋トレアプリ">
 <meta property="og:url" content="https://jdhfjcd.github.io/portfolio/pentore/">
 <meta property="og:image" content="https://jdhfjcd.github.io/portfolio/image/ogp.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,15 +52,16 @@ header::before{width:520px;height:520px;right:-120px;bottom:-250px;background:#E
 header::after{left:-15%;width:130%;height:220px;bottom:-130px;background:#fff}
 .hero{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;align-items:end;padding-top:48px}
 .hero>div:first-child{align-self:center;padding-bottom:110px}
-h1{font-size:clamp(32px,4.9vw,56px)}.hero p.lead{font-size:18px}
+h1{font-size:clamp(30px,9.4vw,60px)}.rec{margin-top:24px}.rec p{font-size:19px;font-weight:900;margin:0 0 8px}.rec ul{display:grid;gap:8px;max-width:520px}.rec li{display:flex;gap:10px;align-items:center;background:#FE6804;color:#fff;border-radius:16px;padding:10px 18px;font-size:19px;font-weight:500;line-height:1.5}.rec svg{flex:none;width:20px}@media(max-width:480px){.rec li{font-size:clamp(13px,4vw,16px);padding:10px 12px;gap:8px}.rec svg{width:17px}}@media(min-width:821px){h1{font-size:clamp(40px,5.1vw,60px)}}.hero p.lead{font-size:18px}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.who{font-size:15px;margin-top:26px;font-weight:700}
 .mascot{text-align:center;padding-bottom:34px}.bubble{position:relative;display:inline-block;background:#fff;border-radius:18px;padding:9px 22px;font-weight:700;margin-bottom:18px}.bubble::after{content:"";position:absolute;left:50%;bottom:-7px;width:16px;height:16px;margin-left:-8px;background:#fff;transform:rotate(45deg)}
 .mascot button{display:block;margin:auto;width:min(100%,370px)}.mascot img{width:100%;aspect-ratio:508/554;object-fit:contain;transform-origin:50% 100%}
 @media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr);padding-top:32px}.hero>div:first-child{padding-bottom:0}.mascot button{width:230px}}
 </style>
 <header><div class="in hero">
- <div><h1>開いた瞬間に、<br>今日やることが<br>決まっている<span class="nb">筋トレアプリ</span></h1>
-  <p class="lead">ダンベルもベンチも買った。でも、何を何回やればいいかわからない。そんな人に、ペンギンコーチ「ぺん太」が今日のメニューを渡します。</p>
+ <div><h1>家トレ、<br>サボりがちな人へ。</h1>
+  <p class="lead">ペンギンコーチ「ぺん太」が、今日のメニューを渡します。</p>
+  <div class="rec"><p>こんな人におすすめ！</p><ul><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.5l5 5L17 5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>ジムに行くのは、気が引ける</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.5l5 5L17 5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>器具は買ったけど、やり方がわからない</li><li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10.5l5 5L17 5" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg>気が乗らなくて、結局やっていない</li></ul></div>
   <div class="go"><a class="pill main" href="#try">触ってみる</a><a class="pill" href="https://github.com/jdhfjcd/pentore" target="_blank" rel="noopener">GitHub</a></div>
   <p class="who">jdhfjcd｜個人開発（企画、UI/UX設計、種目データ設計）<br>Flutter / Firebase / Google ML Kit / Claude Code</p></div>
  <div class="mascot"><p class="bubble" id="heroSay" role="status">ぼくをつついてみて！</p><button type="button" id="heroPenta" aria-label="ぺん太をつつく"><img src="img/penta-encourage.webp" width="440" height="480" alt=""></button></div>
@@ -68,12 +69,12 @@ h1{font-size:clamp(32px,4.9vw,56px)}.hero p.lead{font-size:18px}
 
 <section id="who"><div class="in">
  <p class="label">使う人</p>
- <h2>器具を買ったのに、<span class="nb">置物になっている人</span></h2>
- <p class="lead">在宅ワークの20代男性、筋トレ初心者を思い浮かべてつくりました。</p>
+ <h2>器具は買った。<span class="nb">でも、やらなかった人</span></h2>
+ <p class="lead">ジムに行くのは気が引ける。でも、家でちょっとやるなら、ありかも。そう思って器具を買った、筋トレ初心者を思い浮かべてつくりました。</p>
  <div class="three">
-  <div class="card"><h3>場面</h3><p class="soft">仕事が終わった夜。通勤がなく、ほとんど歩いていない。部屋の隅に、買ったばかりのダンベルとベンチがある。</p></div>
-  <div class="card"><h3>困りごと</h3><p class="soft">何を、何回、どの重さでやればいいかわからない。調べるうちに面倒になり、「明日こそ」と思って寝る。</p></div>
-  <div class="card" style="background:var(--navy);border-color:var(--navy);color:#fff"><h3>だから</h3><p>考えることをなくす。開いてボタンを押せば、もう始まっているアプリに。</p></div>
+  <div class="card"><h3>場面</h3><p class="soft">ダンベルとベンチが届いた。「これで、家でちょっとずつできる」と思っていた。</p></div>
+  <div class="card"><h3>困りごと</h3><p class="soft">いざとなると、やり方がわからない。調べるのも面倒で、気が乗らない。結局やらないまま、器具は部屋の置物に。</p></div>
+  <div class="card" style="background:var(--navy);border-color:var(--navy);color:#fff"><h3>だから</h3><p>やり方は、アプリが決める。気が乗らない日は、ぺん太が呼びにくる。開いてボタンを押せば、もう始まっている。</p></div>
  </div>
 </div></section>
 
