@@ -108,3 +108,7 @@ figcaption{font-size:14px;font-weight:700;margin-top:8px;line-height:1.6}
 .card .demo{margin:-14px 0 18px;font-size:13px;line-height:1.7;color:var(--soft)}
 .story .now::before{background:#FFD166}
 .nb{display:inline-block}
+
+/* Products：3つ目のカードも横に並べる */
+@media(min-width:1000px){.cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;max-width:none}}
+@media(min-width:861px) and (max-width:999px){.card:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 16px);justify-self:center}}
