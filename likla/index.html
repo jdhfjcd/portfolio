@@ -198,6 +198,35 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
 @media(max-width:900px){.same{grid-template-columns:minmax(0,1fr);gap:20px}.same p{margin-bottom:14px}.scr{height:138px}}
 @media(max-width:480px){.scale span{font-size:12px}.split{font-size:13px}.split span{padding-left:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 工夫5：検索の手間をくらべる */
+.steps{display:grid;gap:22px;margin-top:36px}.steps h3{font-size:18px;margin-bottom:10px}
+.steps ol{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:30px}
+.steps li{position:relative;background:#fff;border:1.5px solid var(--line);border-radius:12px;min-height:58px;padding:8px 4px;display:grid;place-items:center;white-space:nowrap;font-weight:500;line-height:1.5;color:var(--soft)}
+.steps li+li::before{content:"";position:absolute;left:-23px;top:50%;width:9px;height:9px;border:solid #8a8a86;border-width:2.5px 2.5px 0 0;background:none;transform:translateY(-50%) rotate(45deg);z-index:1}
+.steps .goal{border-color:var(--ink);color:var(--ink);font-weight:700}
+.steps .fast li{color:var(--ink);font-weight:700}.steps .fast .goal{background:var(--deep);border-color:var(--deep);color:#fff}
+@media(max-width:820px){.steps{grid-template-columns:1fr 1fr;gap:14px}.steps ol{grid-template-columns:minmax(0,1fr);gap:22px}.steps li{min-height:48px;font-size:15px}.steps li+li::before{left:50%;top:-16px;transform:translateX(-50%) rotate(135deg)}}
+#ui5 .maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:44px}#ui5 .maps h3{margin-top:16px}#ui5 .maps p{color:var(--soft)}
+#ui5 .two{margin-top:64px}#ui5 .one{width:min(100%,400px);margin:auto}
+@media(max-width:760px){#ui5 .maps{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(80%,330px);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}#ui5 .maps li{scroll-snap-align:start}}
+/* 工夫2と4：触ってためす */
+.toy{align-items:center}.ctl label{display:flex;justify-content:space-between;gap:12px;font-weight:700}.ctl output{color:var(--deep);font-weight:900;white-space:nowrap}
+.ctl input{display:block;width:100%;height:44px;margin-bottom:12px;accent-color:var(--deep)}
+.ctl .why{background:var(--mist);border-radius:14px;padding:14px 18px;font-weight:700;min-height:86px;display:flex;align-items:center}
+.mini{width:min(100%,427px);margin:auto;padding:14px 22px 30px;color:#231918;font-family:Roboto,"Noto Sans JP","Noto Sans CJK JP",sans-serif;line-height:1.45}
+.mini .logo{font-size:30px;border-bottom:1px solid #000;padding-bottom:6px;color:#000}.mini .n{font-size:18px;font-weight:700;margin:22px 0 14px}
+.mini .row{display:flex;align-items:flex-end;gap:16px}.mini .st{flex:1;min-height:118px;display:flex;flex-direction:column;justify-content:flex-end;border-bottom:1px solid #000;padding-bottom:4px}
+.mini .st b{font-size:16px}.mini .st strong{font-size:40px;line-height:1.3;white-space:nowrap}.mini .st small{font-size:12px;color:#666}.mini .st.trend b{font-size:14px}.mini .st.trend strong{color:#757575}.mini .st.none b{font-size:14px;font-weight:400}.mini .st.none strong{font-size:56px;line-height:1.15}
+.mini .ph{flex:none;width:118px;height:84px;border-radius:16px;background:#eee url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%239e9e9e'%3E%3Cpath d='M11 9H9V2H7v7H5V2H3v7c0 2.120 1.660 3.840 3.750 3.970V22h2.500v-9.030C11.340 12.840 13 11.120 13 9V2h-2v7zm5-3v8h2.500v8H21V2c-2.760 0-5 2.240-5 4z'/%3E%3C/svg%3E") center/36px no-repeat}
+.mini.tall{padding-bottom:0}.mini .log{font-size:14px;color:#5a5a5e;margin-top:16px;min-height:44px}.mini .snk{display:flex;align-items:center;min-height:84px;margin:14px -22px 0;padding:12px 22px;background:#392E2D;color:#FFEDEB;font-size:15px;line-height:1.6}
+.pick,.rule{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:40px}
+.pick button{font:inherit;color:var(--soft);font-size:16px;line-height:1.7;text-align:left;width:100%;height:100%;display:flex;flex-direction:column;background:#fff;border:2px solid var(--line);border-radius:16px;padding:16px 20px;cursor:pointer}.pick b{display:block;color:var(--ink);font-size:18px}.pick button:hover{border-color:#a5a5a0}.pick [aria-pressed=true]{border-color:var(--deep);background:var(--pale)}
+.rule li{border:2px solid var(--line);border-radius:16px;padding:16px 20px;transition:background .2s,border-color .2s}.rule h3{font-size:18px}.rule p{color:var(--soft);font-size:16px;line-height:1.7}.rule .hit{border-color:var(--deep);background:var(--pale)}
+.geo{display:block;width:100%;margin:-4px 0 14px}.ask{font-weight:700}
+.stamps4{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:8px}.stamps4 button{font:inherit;font-size:13px;font-weight:700;line-height:1.4;color:inherit;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:8px 0;cursor:pointer;white-space:nowrap;letter-spacing:-.03em}.stamps4 button:hover{border-color:var(--deep)}.stamps4 i{display:block;font-style:normal;font-size:28px;line-height:1.4}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}.tools button{font:inherit;font-size:15px;font-weight:700;color:inherit;min-height:46px;padding:0 18px;border-radius:10px;border:1.5px solid #a5a5a0;background:#fff;cursor:pointer}.tools button:hover{border-color:var(--ink)}
+@media(max-width:820px){.pick,.rule{grid-template-columns:minmax(0,1fr);gap:12px;margin-top:28px}}
+@media(max-width:420px){.mini{padding-inline:16px}.mini .ph{width:92px;height:72px}.mini .snk{margin-inline:-16px;padding-inline:16px}.mini .st strong{font-size:36px}}
 /* 使う人 */
 #who{background:var(--mist)}
 .personas{display:grid;gap:56px;margin-top:36px}
@@ -297,13 +326,17 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
 
 <section id="ui2" class="feat"><div class="in">
  <p class="label"><b>2</b>情報がないとき</p>
- <div><h2>データがなくても、推測で埋めない</h2>
-  <p class="lead">「空いてるはず」と思って行ったら、混んでいた。そんながっかりを防ぐため、情報の確かさで見せ方を変えています。</p>
-  <ol class="same gap">
-   <li><h3><span class="dot">A</span>直近20分に報告がある</h3><p>今の混み具合を、黒ではっきり見せる。</p><div class="scr"><b>😐 ちょい混み</b><strong>約10分</strong><span>たった今・1人が報告</span></div></li>
-   <li><h3><span class="dot">B</span>過去の記録だけがある</h3><p>いつもの傾向を、グレーで控えめに見せる。</p><div class="scr gray"><b>いつもこの時間は 🙂 空いてる</b><strong>約5分</strong><span>今の報告なし・過去8件の報告から</span></div></li>
-   <li><h3><span class="dot">C</span>どちらもない</h3><p>推測せず、「--」と正直に伝える。</p><div class="scr"><b>混み具合</b><strong>--</strong><span>最近の報告なし</span></div></li>
-  </ol></div>
+ <h2>データがなくても、推測で埋めない</h2>
+ <p class="lead">「空いてるはず」と思って行ったら、混んでいた。そんながっかりを防ぐため、情報の確かさで見せ方を変えています。つまみを動かして、画面の変わり方を見てください。</p>
+ <div class="two gap toy">
+  <div class="ctl">
+   <label for="ago">最後の報告<output id="agoV" for="ago"></output></label><input type="range" id="ago" min="0" max="60" value="3">
+   <label for="past">この時間帯の、過去の報告<output id="pastV" for="past"></output></label><input type="range" id="past" min="0" max="10" value="8">
+   <p class="why" id="why2" role="status"></p>
+  </div>
+  <div class="phone mini"><p class="logo"><b>L</b>ikla</p><p class="n">カフェテリア・トモ</p><div class="row"><div class="st" id="st2"></div><span class="ph" aria-hidden="true"></span></div></div>
+ </div>
+ <ol class="pick" id="pick2"><li><button type="button" data-v="3,8"><b>直近20分に報告がある</b>今の混み具合を、黒ではっきり見せる。</button></li><li><button type="button" data-v="45,8"><b>過去の記録だけがある</b>いつもの傾向を、グレーで控えめに見せる。3件集まるまでは、傾向と呼ばない。</button></li><li><button type="button" data-v="45,1"><b>どちらもない</b>推測せず、「--」と正直に伝える。</button></li></ol>
 </div></section>
 
 <section id="ui3" class="feat mist"><div class="in">
@@ -317,19 +350,31 @@ footer .logo{font-size:52px;color:#fff;line-height:1.4}
 
 <section id="ui4" class="feat"><div class="in">
  <p class="label"><b>4</b>誤入力の防止</p>
- <div><h2>ユーザーの誤入力を防ぐ</h2>
-  <p class="lead soft">間違った報告や、いたずらの報告が混ざると、混み具合を信じてもらえません。送る前に止め、理由もその場で知らせます。</p>
-  <div class="gap" style="border-radius:14px;overflow:hidden"><img src="img/limit.webp" width="1080" height="168" loading="lazy" alt="キャンパスの近く（1km以内）にいるときだけ報告できます（今は約5.2km離れています）"></div>
-  <div class="three" style="margin-top:32px"><div><h3>離れた場所からの報告</h3><p class="soft">キャンパスから1km以内にいるときだけ報告できる。</p></div><div><h3>同じ人の連続報告</h3><p class="soft">同じ学食へは10分に1回まで。残り時間も伝える。</p></div><div><h3>押し間違いや偏り</h3><p class="soft">同じ人の報告は最新の1件だけを数え、結果の偏りを抑える。</p></div></div></div>
+ <h2>間違いも、いたずらも、<span class="nb">送る前に止める</span></h2>
+ <p class="lead">実際とちがう報告が混ざると、混み具合を信じてもらえません。だから送る前に確かめて、止めるときは理由も伝えます。いたずらするつもりで、報告してみてください。</p>
+ <div class="two gap toy">
+  <div class="ctl">
+   <label for="dist">今いる場所<output id="distV" for="dist"></output></label><input type="range" id="dist" min="1" max="60" value="52">
+   <svg class="geo" viewBox="0 0 440 150" role="img" aria-label="キャンパスから1kmの範囲と、今いる場所"><circle cx="76" cy="75" r="60" fill="#ffe3e1" stroke="#c9262b" stroke-width="2" stroke-dasharray="6 6"/><path d="M62 82V66l14-9 14 9v16z" fill="#c9262b"/><text x="76" y="103" text-anchor="middle" font-size="14" font-weight="700" fill="#8e1a1f">キャンパス</text><text x="146" y="28" font-size="14" fill="#5a5a5e">1km以内</text><g id="me4"><circle r="11" fill="#1668dc" stroke="#fff" stroke-width="3"/><text y="-19" text-anchor="middle" font-size="14" font-weight="700" fill="#141414">自分</text></g></svg>
+   <p class="ask">今どれくらい混んでる？</p>
+   <div class="stamps4" id="stamps4"></div>
+   <div class="tools"><button type="button" id="wait4">5分たったことにする</button><button type="button" id="reset4">最初から</button></div>
+  </div>
+  <div class="phone mini tall"><p class="logo"><b>L</b>ikla</p><p class="n">カフェテリア・トモ</p><div class="row"><div class="st" id="st4"></div><span class="ph" aria-hidden="true"></span></div><p class="log" id="log4"></p><p class="snk" id="snk4" role="status"></p></div>
+ </div>
+ <ul class="rule" id="rule4"><li data-r="far"><h3>離れた場所からの報告</h3><p>キャンパスから1km以内にいるときだけ報告できる。</p></li><li data-r="cool"><h3>同じ人の連続報告</h3><p>同じ学食へは10分に1回まで。残り時間も伝える。</p></li><li data-r="one"><h3>押し間違いや偏り</h3><p>同じ人の報告は最新の1件だけを数え、古い報告ほど軽く数える。</p></li></ul>
 </div></section>
 
 <section id="ui5" class="feat mist"><div class="in">
  <p class="label"><b>5</b>マップと店舗</p>
- <h2>学食が混んでいたら、近くの店へ</h2>
+ <h2>マップを開いたら、<span class="nb">もう店が並んでいる</span></h2>
+ <p class="lead">学食が混んでいたら、近くの店へ。でも急いでいる昼に、検索する言葉を考えて打ち込むのは面倒です。だから開いた瞬間に、今いる場所のまわりを「レストラン」で検索した結果を出しています。</p>
+ <div class="steps"><div><h3>自分で検索すると</h3><ol><li>地図を開く</li><li>検索欄を押す</li><li>入力</li><li>検索する</li><li class=goal>店が並ぶ</li></ol></div><div class="fast"><h3>Liklaなら</h3><ol><li>マップを開く</li><li class=goal>店が並ぶ</li></ol></div></div>
+ <ol class="maps" tabindex="0" aria-label="マップから店を決めるまでの画面"><li><div class="phone"><img src="img/flow-map.webp" width="445" height="900" loading="lazy" alt="マップを開いた画面。現在地のまわりの店に、もうピンが立っている"></div><h3>マップを開く</h3><p>近くの店に、もうピンが立っている。</p></li><li><div class="phone"><img src="img/flow-card.webp" width="445" height="900" loading="lazy" alt="ピンを押した画面。店の名前、評価4.0、写真がカードで出ている"></div><h3>ピンを押す</h3><p>名前と評価と写真が、その場でわかる。</p></li><li><div class="phone"><img src="img/flow-detail.webp" width="445" height="900" loading="lazy" alt="店舗の詳細画面。写真、評価、Google Mapで開くボタン、クチコミが並んでいる"></div><h3>くわしく見る</h3><p>写真とクチコミで決めて、Google Mapで向かう。</p></li></ol>
  <div class="two gap">
   <div>
-   <ul class="pts" style="margin-top:0"><li><div><h3>現在地のまわりを表示</h3><p>ジャンルでも検索できる。</p></div></li><li><div><h3>写真と評価で選べる</h3><p>クチコミも読める。混雑時に外へ食べに行く28人のうち18人が「店選びで口コミを参考にする」と回答。</p></div></li><li><div><h3>「いいね」で次の候補に</h3><p>マイページからいつでも開ける。</p></div></li></ul></div>
-  <div class="maps"><div class="phone"><img src="img/map.webp" width="780" height="1105" loading="lazy" alt="市ヶ谷周辺の店をピンで表示したマップと、店舗カード"></div><div class="phone"><img src="img/detail.webp" width="780" height="1076" loading="lazy" alt="店舗詳細。写真、評価、いいねボタン、Google Mapで開くボタン"></div></div>
+   <ul class="pts" style="margin-top:0"><li><div><h3>食べたいものが決まっていれば</h3><p>検索ボタンから、ジャンルで探し直せる。</p></div></li><li><div><h3>写真と評価で選べる</h3><p>クチコミも読める。混雑時に外へ食べに行く28人のうち18人が「店選びで口コミを参考にする」と回答。</p></div></li><li><div><h3>「いいね」で次の候補に</h3><p>マイページからいつでも開ける。</p></div></li></ul></div>
+  <div class="phone one"><img src="img/flow-search.webp" width="445" height="536" loading="lazy" alt="マップの検索欄に「ラーメン」と入力しているところ"></div>
  </div>
 </div></section>
 
@@ -431,5 +476,6 @@ addEventListener('resize',fit);fit();verdict();
 draw();
 }
 </script>
+<script src="tries.js"></script>
 </body>
 </html>
