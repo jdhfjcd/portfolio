@@ -71,6 +71,19 @@ function poke(btn,say,mood,line){
 }
 $('heroPenta').onclick=()=>poke($('heroPenta'),$('heroSay'),'encourage','ぼくをつついてみて！');
 
+// ---- 紙吹雪（結果画面と、工夫2） ----
+function party(box){
+ if(calm)return;
+ const c=document.createElement('div'),w=box.clientWidth,h=box.clientHeight;c.className='conf';c.setAttribute('aria-hidden','true');
+ c.innerHTML='<i></i>'.repeat(56);box.append(c);
+ [...c.children].forEach((e,i)=>{const a=Math.random()*Math.PI*2,d=.25+Math.random()*.55,x=Math.cos(a)*w*d,y=Math.sin(a)*h*d*.6,t=Math.random()*720;
+  e.style.background=['#fff','#12355B','#FFF7E8','#FACC4B','#D6EAF8'][i%5];
+  e.animate([{transform:'translate(0,0) scale(.3)',opacity:1},{transform:`translate(${x}px,${y}px) rotate(${t}deg)`,opacity:1,offset:.35},{transform:`translate(${x*1.1}px,${y+h*.45}px) rotate(${t*2}deg)`,opacity:0}],{duration:1800+Math.random()*1000,easing:'cubic-bezier(.15,.7,.4,1)'})});
+ setTimeout(()=>c.remove(),2900);
+}
+$('cheer').onclick=()=>{const b=$('party');if(innerWidth<821)b.scrollIntoView({block:'center',behavior:calm?'auto':'smooth'});party(b)};
+new IntersectionObserver((l,o)=>{if(l[0].isIntersecting){o.disconnect();party($('party'))}},{threshold:.5}).observe($('party'));
+
 // ---- 体験版アプリ ----
 const PARTS=['胸','肩','腹','脚'],OF={chest:0,arm:1,back:1,core:2,leg:3};
 const need=s=>5*(s+1);
@@ -119,6 +132,7 @@ function go(v){
  clearInterval(timer);st.tab=v;const box=$('view'),full=['run','rest','rpe','result'].includes(v);
  box.innerHTML=V[v]();box.className='view v-'+v;$('tabs').hidden=full;$('tip').textContent=TIP[v];
  $('tabs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.t===v?'page':'false'));
+ if(v==='result')party(box);
  if(v==='rest')timer=setInterval(()=>{if(--st.rest<=0)go('run');else{const e=plan(st.f,st.short).ex[0],r=st.rest;$('clock').textContent=String(Math.floor(r/60)).padStart(2,'0')+':'+String(r%60).padStart(2,'0');box.querySelector('.ring').style.setProperty('--p',Math.min(1,r/e.rest)*360+'deg')}},1000);
 }
 function redraw(sel){const s=$('view').querySelector('.scroll')?.scrollTop||0;go(st.tab);const n=$('view').querySelector('.scroll');if(n)n.scrollTop=s;$('view').querySelector(sel)?.focus({preventScroll:true})}
@@ -138,11 +152,11 @@ $('view').onclick=e=>{const b=e.target.closest('button');if(!b)return;
 $('again').onclick=()=>{reset();go('home')};
 const fit=()=>{$('app').style.zoom=Math.min(1,$('app').parentElement.clientWidth/406)};addEventListener('resize',fit);fit();go('home');
 
-// ---- 工夫4：通知の圧（アプリの reminder_lines.dart から） ----
+// ---- 工夫6：通知の圧（アプリの reminder_lines.dart から） ----
 const TONE=[['やさしめ','ねえねえ、今日いっしょにやる日だよ。ちょっとだけでいいから、かまって？','おはよう。昨日の分、今日いっしょにやろう','welcome-back'],['ふつう','ねえ、今ヒマ？ ヒマだよね？ ぼくとトレーニングしよ！','おはよう！ 昨日の分、今日やろ？ ぼく、もう着替えたよ','encourage'],['つよめ','通知、消そうとしたでしょ。消す前に1セットやろ？','おはよう！！ 起きた？ 起きたよね？ 昨日の分、今日いっしょにやろ！','pressure']];
 const tone=i=>{const t=TONE[i];$('tone').innerHTML=TONE.map((x,k)=>`<button type="button" aria-pressed="${k===i}">${x[0]}</button>`).join('');$('notes').innerHTML=[['やる日の19:00',t[1]],['やらなかった次の日の8:00',t[2]]].map(([a,b])=>`<div class="noti"><img src="img/icon.png" alt=""><div><small>ぺん太・${a}</small><p>${b}</p></div></div>`).join('');$('toneP').src=img(t[3]);$('tone').querySelectorAll('button').forEach((b,k)=>b.onclick=()=>{tone(k);$('tone').children[k].focus()})};tone(1);
 
-// ---- 工夫5：ひざの角度で数える（曲げて110度を下回り、伸ばして155度を超えたら1回） ----
+// ---- 工夫7：ひざの角度で数える（曲げて110度を下回り、伸ばして155度を超えたら1回） ----
 let cnt=0,down=false;
 function squat(){
  const a=+$('knee').value,h=(180-a)/2*Math.PI/180,L=46,fx=100,fy=176,kx=fx+Math.sin(h)*L,ky=fy-Math.cos(h)*L,hx=kx-Math.sin(h)*L*1.0,hy=ky-Math.cos(h)*L,lean=h*.55,sx=hx+Math.sin(lean)*52,sy=hy-Math.cos(lean)*52;
@@ -152,7 +166,7 @@ function squat(){
 }
 $('knee').oninput=squat;squat();
 
-// ---- 工夫7：持っている器具でできる種目数（必須の器具だけで数える） ----
+// ---- 工夫9：持っている器具でできる種目数（必須の器具だけで数える） ----
 const own=new Set(['d']);
 function equip(){const d=own.has('d'),b=own.has('b');$('eqn').textContent=5+(d?18:0)+(b?3:0)+(d&&b?8:0);$('press').textContent=d?(b?'できる（立っても、座ってもOK）':'できる（立った形で）'):'ダンベルが必要';$('fly').textContent=d&&b?'できる':'ダンベルとベンチが必要';document.querySelectorAll('#eq button').forEach(x=>x.setAttribute('aria-pressed',own.has(x.dataset.e)))}
 $('eq').onclick=e=>{const k=e.target.closest('button')?.dataset.e;if(!k)return;own.has(k)?own.delete(k):own.add(k);equip()};equip();
